@@ -71,21 +71,19 @@ body {
     color: aliceblue;
 }
 
+
+
+
 .header__logo{
     max-width: 100%;
     width: 150px;
 }
 
-
-.header__input {
+.header__open-nav-buttom {
     display: none;
 }
 
-.header__input:checked ~ .header__nav {
-    display: flex;
-}
-
-.header__open-nav-buttom {
+.header__input {
     display: none;
 }
 
@@ -220,29 +218,32 @@ h1 {
     margin: 0;
     border: 3px solid rgba(244, 130, 0, 0.946);
     border-radius: 5px;
-    color: aliceblue;
     padding: 2px;
-    font-size: 12px;
-    font-weight: bolder;
     width: 80%;
+    background-color: transparent;
 } 
 
 .load-bar__bar {
     background-color: rgba(244, 130, 0, 0.700);
+    color: aliceblue;
     border-radius: 4px;
-    padding: 2px 2px;
+    height: 14px; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    animation: cargarBarras 2s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+    transform-origin: left; 
 }
 
-.bar-80 {
-    width: 80%;
-}
 
-.bar-90 {
-    width: 90%;
-}
+.bar-80 { width: 80%;}
+.bar-90 { width: 90%;}
+.bar-70 { width: 70%;}
 
-.bar-70 {
-    width: 70%;
+@keyframes cargarBarras {
+    from {
+        width: 0%;
+    }
 }
 
 
